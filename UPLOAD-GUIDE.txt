@@ -1,0 +1,29 @@
+SUBHASRI TECHFOLIO — ANDROID GITHUB UPLOAD GUIDE
+
+Files in this package:
+1. index.html                         — updated portfolio page
+2. ai-robot-background.png            — AI robot hero/background image
+3. resume-original.pdf                — original resume PDF for download button
+4. digital-marketing-certificate.png  — cropped original Tech S-Cube attendance certificate
+
+HealthVision AI APK:
+The APK is already present in the public HealthVision-AI repository at the repository root as HealthVisionAI-demo.apk.
+The page links directly to the verified raw GitHub file. No duplicate APK upload is needed.
+
+UPLOAD USING AN ANDROID PHONE:
+1. Download Subhasri_Techfolio_Updated_Package.zip and extract it using your phone's Files app.
+2. Open Chrome and sign in to GitHub with the account that owns subhasrivelu19-wq.
+3. Open the portfolio repository: https://github.com/subhasrivelu19-wq/subhasri-techfolio
+4. Open the repository's Code tab. Tap Add file, then Upload files.
+5. Select the four files listed above from the extracted subhasri_portfolio folder.
+6. Make sure all four files are uploaded to the repository root (not inside another folder).
+7. Scroll to Commit changes. Use a message such as: Update portfolio with AI neon design and complete profile.
+8. Commit directly to the main branch (or the branch configured for GitHub Pages).
+9. Wait for GitHub Pages to finish publishing, then refresh:
+   https://subhasrivelu19-wq.github.io/subhasri-techfolio/
+
+IMPORTANT:
+- Keep the exact filenames. The HTML references the assets by these names.
+- This package has been prepared but has NOT been uploaded or committed to GitHub.
+- The portfolio will not change online until you complete the commit.
+- The resume PDF is your existing uploaded resume (kept unchanged).
